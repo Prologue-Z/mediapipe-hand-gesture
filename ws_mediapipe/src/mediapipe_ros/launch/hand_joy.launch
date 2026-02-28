@@ -1,0 +1,15 @@
+<launch>
+
+    <include file="$(dirname)/hands.launch" >
+    </include>
+
+    <node 
+        name="joypub_node"
+        pkg="mediapipe_ros" 
+        type="joypub_node.py" 
+        output="screen"
+        respawn="true"
+        respawn_delay="500"
+        >
+    </node>
+</launch>

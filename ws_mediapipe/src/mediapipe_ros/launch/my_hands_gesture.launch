@@ -1,0 +1,15 @@
+<launch>
+
+    <include file="$(dirname)/rgb_camera.launch" >
+    </include>
+
+    <node 
+        name="my_hands_gesture"
+        pkg="mediapipe_ros" 
+        type="my_hands_gesture.py" 
+        output="screen"
+        respawn="true"
+        respawn_delay="500"
+        >
+    </node>
+</launch>
